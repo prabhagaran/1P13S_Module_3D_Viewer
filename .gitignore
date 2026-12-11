@@ -1,2 +1,6 @@
 *.step
 *.stp
+*.x_t
+*.x_b
+*.sldprt
+*.sldasm
